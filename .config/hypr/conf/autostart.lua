@@ -26,7 +26,7 @@ hl.on("hyprland.start", function()
     )
 
     -- Browser
-    hl.exec_cmd("brave")
+    hl.exec_cmd("helium-browser")
 
     -- Wallpaper daemon
     hl.exec_cmd("awww-daemon")

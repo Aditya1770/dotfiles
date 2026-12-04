@@ -160,8 +160,7 @@ hl.bind("SUPER + V",
 
 -- Misc
 
-hl.bind("SUPER + L",
-    hl.dsp.exec_cmd("[float] /home/aditya/scripts/powermenu.sh"))
+hl.bind("SUPER + L", hl.dsp.exec_cmd("hyprlock"))
 
 hl.bind("SUPER + F",
     hl.dsp.window.fullscreen())

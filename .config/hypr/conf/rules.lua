@@ -94,8 +94,23 @@ hl.workspace_rule({
     gaps_in = 0,
 })
 
+hl.window_rule({
+    match = {
+        float = false,
+        workspace = "w[tv1]",
+    },
+    rounding = 0,
+    border_size = 0,
+})
 
-
+hl.window_rule({
+    match = {
+        float = false,
+        workspace = "f[1]",
+    },
+    rounding = 0,
+    border_size = 0,
+})
 
 -- Brave
 hl.window_rule({
